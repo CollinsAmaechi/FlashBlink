@@ -4,6 +4,8 @@
     <application
         android:allowBackup="true"
         android:label="FlashBlink"
+        android:icon="@drawable/ic_flashblink"
+        android:roundIcon="@drawable/ic_flashblink"
         android:theme="@android:style/Theme.Material.NoActionBar"
         android:supportsRtl="true">
         <activity
